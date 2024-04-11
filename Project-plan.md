@@ -1,0 +1,1 @@
+First week: Get approval for the project.
