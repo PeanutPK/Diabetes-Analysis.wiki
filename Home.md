@@ -1,5 +1,7 @@
 # Diabetes Checker
 
-week 1: design code structure for MVC design patterns.
+week 1: EDA for storytelling.
 
-week 2: create classes for model, control, and view.
+week 2: design code structure for MVC design patterns.
+
+week 3: create classes for model, control, and view.
