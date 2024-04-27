@@ -1,4 +1,4 @@
-## Welcome to the Diabetes Checker Wiki!
+# Welcome to the Diabetes Checker Wiki!
 
 Here is a list of links that will direct you to other pages.
 
