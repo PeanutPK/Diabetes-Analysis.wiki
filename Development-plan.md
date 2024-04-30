@@ -1,5 +1,5 @@
 week 1: EDA for storytelling.
 
-week 2: design code structure for MVC design patterns.
+week 2: create UI and some of the function
 
-week 3: create classes for model, control, and view.
+week 3: finish all of the main functions
